@@ -1,0 +1,10 @@
+datasets/
+.venv/
+.venv-1/
+.conda/
+__pycache__/
+*.pyc
+.vscode/
+*.pt
+*.onnx
+runs/
