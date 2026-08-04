@@ -1,6 +1,6 @@
 # Class-Agnostic Maritime Obstacle Detection & Horizon Stabilization
 
-A real-time maritime perception pipeline for Autonomous Surface Vessels (ASVs) that combines deep learning object detection with real-time IMU-driven horizon stabilization. This project is optimized for production performance using C++ and a unified, single-class hazard detection strategy.
+A real-time maritime perception pipeline for Autonomous Surface Vessels (ASVs) that combines deep learning object detection with real-time IMU-driven horizon stabilization. This project is optimized for production performance using C++ and a unified single-class hazard detection strategy.
 
 ---
 
