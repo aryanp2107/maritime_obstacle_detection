@@ -1,7 +1,7 @@
 # Unified single-class maritime obstacle dataset (USVTrack + LaRS)
 # Ultralytics finds labels by replacing 'images' with 'labels' in each path.
 
-path: path: C:/Users/USER/.vscode/marine-obstacle-stabilization/datasets/unified_maritime  
+path: C:/Users/USER/.vscode/marine-obstacle-stabilization/datasets/unified_maritime  
 train: images/train
 val: images/val
 
