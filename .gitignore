@@ -1,5 +1,6 @@
 datasets/
 .venv/
+venv/
 .venv-1/
 .conda/
 __pycache__/
@@ -8,3 +9,7 @@ __pycache__/
 *.pt
 *.onnx
 runs/
+build/
+data/
+/track
+.DS_Store
