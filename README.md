@@ -9,9 +9,9 @@ University.
 **Team:** Ananda Sangli, Aryan Alpeshkumar Patel, Julee (Woo Jin) Chung
 
 
-![Tracking on a hazy urban river](assets/image1.png)
+![Tracking on a hazy urban river](image01.png)
 
-![Tracking on a clear canal](assets/image2.png)
+![Tracking on a clear canal](image02.png)
 
 
 
