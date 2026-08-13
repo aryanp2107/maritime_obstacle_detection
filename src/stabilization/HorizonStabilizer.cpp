@@ -1,3 +1,4 @@
+// Ananda Sangli, 08/01/2026, implementation file for HorizonStabilizer class
 #include "../../include/stabilization/HorizonStabilizer.hpp"
 
 cv::Mat HorizonStabilizer::stabilize(const cv::Mat& frame, double rollDegrees){

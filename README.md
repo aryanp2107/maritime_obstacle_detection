@@ -29,3 +29,16 @@ marine-obstacle-stabilization/
 ├── include/           # Modular C++ Header files (IMU, Kalman Tracker, YOLO Engine)
 ├── src/               # Low-latency C++ source implementations & multi-threaded main loop
 └── config/            # Camera intrinsic matrices and runtime calibration profiles
+
+---
+
+## Build Commands
+camera simulator (introducing fake angle to stable video): 
+```bash
+./simulate_camera.exe
+```
+
+imu stabilizer (for fake imu):
+```bash
+./imu_stabilizer.exe
+```
