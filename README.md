@@ -6,7 +6,7 @@ A perception pipeline for Autonomous Surface Vessels (ASVs) that couples
 Course project for CS5330 (Pattern Recognition & Computer Vision), Northeastern
 University.
 
-**Team:** Ananda Sangli, Aryan Alpeshkumar Patel, Julee (Woo Jin) Chung
+**Team:** Ananda Sangli, Aryan Alpeshkumar Patel, Julee Chung
 
 
 ![Tracking on a hazy urban river](image01.png)
